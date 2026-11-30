@@ -24,7 +24,7 @@ exceptiongroup==1.3.2
     # via pytest
 execnet==2.1.2
     # via pytest-xdist
-forbiddenfruit==0.1.4
+forbiddenfruit==0.1.5
     # via blockbuster
 freezegun==1.5.5
     # via -r requirements/test-common.in
