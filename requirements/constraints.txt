@@ -183,7 +183,7 @@ pytest==9.2.0
     #   pytest-cov
     #   pytest-mock
     #   pytest-xdist
-pytest-codspeed==5.0.4
+pytest-codspeed==5.1.0
     # via
     #   -r requirements/lint.in
     #   -r requirements/test-common.in
