@@ -146,6 +146,7 @@ pluggy==1.7.0
     # via
     #   pytest
     #   pytest-cov
+    #   pytest-xdist
 pre-commit==4.6.2
     # via -r requirements/lint.in
 propcache==0.5.4
@@ -193,7 +194,7 @@ pytest-mock==3.17.0
     # via
     #   -r requirements/lint.in
     #   -r requirements/test-common.in
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
     # via -r requirements/test-common.in
 python-dateutil==3.0.0
     # via freezegun
